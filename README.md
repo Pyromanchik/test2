@@ -1,2 +1,4 @@
-# Hello, world1
+# Hello, world!
+
+I study in Netology
 
